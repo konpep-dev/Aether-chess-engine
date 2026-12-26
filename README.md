@@ -96,6 +96,18 @@ train_gui.bat
 - `aether_distillation_report.html` — Knowledge distillation report.
 - `aether_data_report.html` — Data & architecture report.
 
+## Training Plots
+
+![Training Curves](plots/training_curves.png)
+![Prediction Scatter](plots/prediction_scatter.png)
+![Residual Histogram](plots/residual_histogram.png)
+![Weight Distributions](plots/weight_distributions.png)
+![Learning Dynamics](plots/learning_dynamics.png)
+![Error by Magnitude](plots/error_by_magnitude.png)
+![Layer Parameters](plots/layer_parameters.png)
+![Training Report](plots/training_report.png)
+![Self-Play Evaluation](plots/selfplay_eval.png)
+
 ## License
 
 MIT
