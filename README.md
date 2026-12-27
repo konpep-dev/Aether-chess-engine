@@ -39,9 +39,9 @@ Measured on December 27, 2026, with the engine built from source exactly as in t
 
 The search (alpha-beta, quiescence, transposition table, null-move pruning, killers/history) contributes roughly **+340 Elo** over the raw network evaluation. Results by color for the full engine: 64.0% as White (27W–10D–13L), 51.0% as Black (22W–7D–21L).
 
-![Match results: full engine vs NN only](plots/elo-results.png)
-![Elo estimate with 95% confidence interval](plots/elo-estimate.png)
-![Cumulative score over 100 games](plots/elo-cumulative.png)
+![Match results: full engine vs NN only](elo-results.png)
+![Elo estimate with 95% confidence interval](elo-estimate.png)
+![Cumulative score over 100 games](elo-cumulative.png)
 ![Results by color](plots/elo-by-color.png)
 
 Notes on the measurement:
