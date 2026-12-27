@@ -42,7 +42,7 @@ The search (alpha-beta, quiescence, transposition table, null-move pruning, kill
 ![Match results: full engine vs NN only](elo-results.png)
 ![Elo estimate with 95% confidence interval](elo-estimate.png)
 ![Cumulative score over 100 games](elo-cumulative.png)
-![Results by color](plots/elo-by-color.png)
+![Results by color](elo-by-color.png)
 
 Notes on the measurement:
 
